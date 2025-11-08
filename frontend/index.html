@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Air Quality Dashboard</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Supabase JS -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js/dist/umd/supabase.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Air Quality Monitoring System</h1>
+    </header>
+
+    <section class="header-row">
+      <div class="title">Air Quality Dashboard</div>
+      <div class="header-meta">
+        <div class="header-status" id="header-status">Initializing…</div>
+        <div id="predictions-panel" class="predictions-panel">No predictions</div>
+      </div>
+    </section>
+
+    <section class="chart-area">
+      <div class="tabs">
+        <button class="tab active" data-gas="all">All</button>
+        <button class="tab" data-gas="LPG">LPG</button>
+        <button class="tab" data-gas="Methane">Methane</button>
+        <button class="tab" data-gas="Propane">Propane</button>
+        <button class="tab" data-gas="Alcohol">Alcohol</button>
+      </div>
+      <div class="chart-scroll">
+        <canvas id="aqChart"></canvas>
+      </div>
+    </section>
+
+    <section class="controls">
+      <h3>Controls</h3>
+      <div class="control-row">
+        <button id="toggleFilter">Toggle Rolling Filter</button>
+        <input id="windowInput" type="number" min="1" placeholder="window (e.g. 5)">
+        <button id="setWindow">Set Window</button>
+      </div>
+  <!-- Supabase upload control removed from the UI per request -->
+    </section>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

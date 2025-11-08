@@ -1,0 +1,5 @@
+Present Air → LPG: 27.34 ppm (0.0027%) | Methane: 7.12 ppm (0.0007%) | Propane: 12.89 ppm (0.0012%) | Alcohol: 2.45 ppm (0.0002%)
+Present Air → LPG: 29.10 ppm (0.0029%) | Methane: 7.30 ppm (0.0007%) | Propane: 13.05 ppm (0.0013%) | Alcohol: 2.60 ppm (0.0003%)
+Present Air → LPG: 1200.00 ppm (0.1200%) | Methane: 8.00 ppm (0.0008%) | Propane: 14.00 ppm (0.0014%) | Alcohol: 2.55 ppm (0.0003%)
+Present Air → LPG: 28.50 ppm (0.0028%) | Methane: 7.15 ppm (0.0007%) | Propane: 12.95 ppm (0.0013%) | Alcohol: 2.48 ppm (0.0002%)
+Present Air → LPG: 27.90 ppm (0.0028%) | Methane: 7.10 ppm (0.0007%) | Propane: 12.92 ppm (0.0013%) | Alcohol: 2.47 ppm (0.0002%)

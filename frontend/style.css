@@ -1,0 +1,40 @@
+:root{
+  --bg: #0b1020;
+  --panel: #0f1724;
+  --muted: #94a3b8;
+  --accent: #4f8ef7;
+  --accent-2: #7c4dff;
+  --card: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  --glass: rgba(255,255,255,0.03);
+  --text: #c9ccd0;
+}
+body{font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:var(--text); margin:0}
+.container{max-width:1200px;margin:28px auto;padding:18px}
+.header-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.title{font-size:1.6rem;font-weight:700;letter-spacing:0.2px}
+.header-meta{display:flex;gap:10px;align-items:center}
+.header-status{font-size:0.95rem;color:var(--muted);background:var(--glass);padding:8px 12px;border-radius:10px}
+.predictions-panel{background:rgba(255,255,255,0.02);padding:8px 12px;border-radius:10px;color:var(--muted);font-weight:600}
+.chart-area{background:var(--card);padding:18px;border-radius:14px;box-shadow: 0 6px 18px rgba(79,142,247,0.12);}
+.tabs{display:flex;gap:8px;margin-bottom:12px}
+.tab{background:transparent;color:var(--muted);border:1px solid rgba(255,255,255,0.04);padding:8px 12px;border-radius:999px;cursor:pointer}
+.tab.active{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;box-shadow:0 6px 18px rgba(79,142,247,0.12);}
+.controls{margin-top:18px;background:var(--panel);padding:14px;border-radius:12px;box-shadow: 0 6px 18px rgba(79,142,247,0.12)}
+.control-row{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.chart-area { position: relative; }
+.chart-area canvas { border-radius: 12px; }
+button{background:var(--accent);color:rgb(233, 227, 227);padding:8px 14px;border-radius:10px;border:none;cursor:pointer;font-weight:600;display:inline-flex;align-items:center;justify-content:center;height:40px}
+/* style the small window input to match the buttons visually */
+#windowInput{height:40px;padding:8px 12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:rgba(255,255,255,0.02);color:var(--text);font-weight:600;width:160px;box-sizing:border-box}
+/* remove number spinner on WebKit and make appearance consistent */
+input[type=number]::-webkit-outer-spin-button, input[type=number]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+input[type=number] { appearance: none; -webkit-appearance: none; -moz-appearance: textfield; }
+/* focus ring */
+#windowInput:focus{outline:none;box-shadow:0 6px 18px rgba(79,142,247,0.08);border-color:rgba(79,142,247,0.22)}
+button.secondary{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted)}
+.status{margin-top:8px;color:var(--muted)}
+.note{display:block;color:var(--muted);font-size:0.9rem}
+
+canvas{width:100% !important; height:420px !important}
+.chart-scroll{overflow-x:auto;padding-bottom:8px}
+.chart-scroll canvas{height:420px}
